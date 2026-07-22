@@ -1367,3 +1367,70 @@ button {
         white-space: nowrap;
     }
 }
+/* ==========================
+   FINAL GALAXY MOBILE FIX
+========================== */
+
+@media (max-width:768px){
+
+    .galaxy-content{
+
+        width:92%;
+
+        max-width:340px;
+
+        margin:auto;
+
+        padding:20px;
+
+    }
+
+    .galaxy-content h1{
+
+        font-size:2rem;
+
+        line-height:1.2;
+
+        margin-bottom:12px;
+
+    }
+
+    .galaxy-content p{
+
+        font-size:.95rem;
+
+        line-height:1.6;
+
+        margin-bottom:20px;
+
+    }
+
+    .love-letter{
+
+        width:100%;
+
+        max-width:100%;
+
+        padding:18px;
+
+        margin-top:15px;
+
+    }
+
+    .love-letter h2{
+
+        font-size:1.4rem;
+
+        margin-bottom:12px;
+
+    }
+
+    .love-letter p{
+
+        font-size:.9rem;
+
+        line-height:1.7;
+
+    }
+
+}
