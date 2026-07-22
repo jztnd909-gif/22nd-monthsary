@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 22nd Monthsary, My Love ♡</title>
+  <meta name="description" content="A romantic galaxy universe for our 22nd monthsary." />
+
+  <!-- Google Fonts: handwriting + elegant body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="loader" class="loader" aria-live="polite">
+    <div class="loader-stars"></div>
+    <div class="loader-content">
+      <div class="loader-heart" aria-hidden="true">
+        <div class="heart-glow"></div>
+        <div class="heart-shape"></div>
+        <div class="loader-orbit"></div>
+      </div>
+      <p class="loader-text">Loading our universe...</p>
+      <p class="loader-subtext">Preparing something special for you ❤️</p>
+      <div class="loader-bar">
+        <div class="loader-bar-fill" id="loader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MAIN WEBSITE ===================== -->
+  <div id="app" class="app hidden">
+
+    <!-- Persistent galaxy background -->
+    <div class="galaxy-bg" aria-hidden="true">
+      <canvas id="star-canvas"></canvas>
+      <div class="nebula nebula-1"></div>
+      <div class="nebula nebula-2"></div>
+      <div class="floating-hearts" id="floating-hearts"></div>
+    </div>
+
+    <!-- Floating music control -->
+    <button id="music-btn" class="music-btn" aria-label="Play or pause music" title="Play our song">
+      <span class="music-icon">🎵</span>
+      <span class="music-wave">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+    <audio id="bg-music" loop preload="auto">
+      <source src="assets/music/romantic-piano.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="hero" class="section hero">
+      <div class="hero-content fade-up">
+        <p class="hero-eyebrow">For the one who holds my universe</p>
+        <h1 class="hero-title">Happy 22nd Monthsary, Bakeet koo ❤️</h1>
+        <p class="hero-subtitle">22 months of memories, laughter, and love.</p>
+        <button id="enter-btn" class="btn-glow">Enter Our Universe</button>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===================== TIMELINE SECTION ===================== -->
+    <section id="timeline" class="section timeline">
+      <div class="section-header fade-up">
+        <h2>Our Love Timeline</h2>
+        <p>Every chapter of us, written in starlight</p>
+      </div>
+      <div class="timeline-track">
+        <article class="timeline-item fade-up" data-delay="0">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-label">Chapter One</span>
+            <h3>First Meeting</h3>
+            <p>Nagchat ni Lakaay kn Bakeet koo, Tas sinungbatam bakeet koo uray busy ka.</p>
+          </div>
+        </article>
+        <article class="timeline-item fade-up" data-delay="1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-label">Chapter Two</span>
+            <h3>First Memories</h3>
+            <p>Nabartek ni lakaay nang sabat kn bakeet koo,puro ta katawa bakeet koo, haan ko malipatan.</p>
+          </div>
+        </article>
+        <article class="timeline-item fade-up" data-delay="2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-label">Chapter Three</span>
+            <h3>Challenges We Overcame</h3>
+            <p>Adu ehn metlang bakeet koo nalampasan ta, we will keep learning bakeet koo.</p>
+          </div>
+        </article>
+        <article class="timeline-item fade-up" data-delay="3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-label">Chapter Four</span>
+            <h3>Happy Moments</h3>
+            <p>Basta kadwak ni bakeet koo Happy ehn ni Lakaay</p>
+          </div>
+        </article>
+        <article class="timeline-item fade-up highlight" data-delay="4">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-label">Today</span>
+            <h3>22 Months Together</h3>
+            <p>Haan nga daytuy ti ending nah, Daytuy ti rugi na bakeet koo</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== INTERACTIVE GALAXY ===================== -->
+    <section id="galaxy" class="section galaxy-section">
+      <div class="section-header fade-up">
+        <h2>My One and Only Galaxy</h2>
+        <p>Click a planet to see my pintasss</p>
+      </div>
+      <div class="galaxy-scene fade-up">
+        <div class="galaxy-core"></div>
+        <button class="planet" data-planet="0" style="--orbit-x: -140px; --orbit-y: -80px; --size: 72px; --color: #ff6eb4;" aria-label="Open memory: Where it all started">
+          <span class="planet-ring"></span>
+          <span class="planet-body"></span>
+          <span class="planet-label">Planet I</span>
+        </button>
+        <button class="planet" data-planet="1" style="--orbit-x: 160px; --orbit-y: -40px; --size: 88px; --color: #c084fc;" aria-label="Open memory: Our happiest memories">
+          <span class="planet-ring"></span>
+          <span class="planet-body"></span>
+          <span class="planet-label">Planet II</span>
+        </button>
+        <button class="planet" data-planet="2" style="--orbit-x: 20px; --orbit-y: 130px; --size: 96px; --color: #f472b6;" aria-label="Open memory: Forever with you">
+          <span class="planet-ring"></span>
+          <span class="planet-body"></span>
+          <span class="planet-label">Planet III</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Memory card modal (planets) -->
+    <div id="memory-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="memory-title">
+      <div class="modal-backdrop"></div>
+      <div class="modal-card memory-card">
+        <button class="modal-close" aria-label="Close memory">&times;</button>
+        <div class="memory-image-wrap">
+          <img id="memory-image" src="" alt="Memory photo" />
+        </div>
+        <p id="memory-date" class="memory-date"></p>
+        <h3 id="memory-title"></h3>
+        <p id="memory-message" class="memory-message"></p>
+      </div>
+    </div>
+
+    <!-- ===================== LOVE LETTER ===================== -->
+    <section id="letter" class="section letter-section">
+      <div class="section-header fade-up">
+        <h2>A Letter For You</h2>
+        <p>Written from the heart, just for you Bakeet koo</p>
+      </div>
+      <div class="letter-wrapper fade-up">
+        <div class="letter-paper">
+          <div class="letter-fold"></div>
+          <div class="letter-content">
+            <p class="letter-greeting">To my Bakket koo,</p>
+            <p>
+              Salamat bakeet koo ta kadwak sika this 22 months.
+              Thank you for accepting my flaws, my jokes, and my imperfections.
+            </p>
+            <p>
+              Amin nga oras nga kadwak sika ket haan ko malipatan eng enggana.
+              I hope we continue creating our own universe together.
+            </p>
+            <p class="letter-closing">I love you always in all ways bakeet koo❤️</p>
+            <div class="letter-hearts" aria-hidden="true">♡ ♡ ♡</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PHOTO GALLERY ===================== -->
+    <section id="gallery" class="section gallery-section">
+      <div class="section-header fade-up">
+        <h2>Our Star Gallery</h2>
+        <p>Memories shining like stars in the night</p>
+      </div>
+      <div class="photo-grid fade-up" id="photo-grid">
+        <!-- Populated by script.js from PHOTOS array -->
+      </div>
+    </section>
+
+    <!-- Photo lightbox -->
+    <div id="photo-lightbox" class="modal" hidden role="dialog" aria-modal="true">
+      <div class="modal-backdrop"></div>
+      <div class="lightbox-content">
+        <button class="modal-close" aria-label="Close photo">&times;</button>
+        <img id="lightbox-image" src="" alt="Memory photo" />
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <!-- ===================== SURPRISE SECTION ===================== -->
+    <section id="surprise" class="section surprise-section">
+      <div class="surprise-content fade-up">
+        <h2>One More Thing...</h2>
+        <button id="open-heart-btn" class="btn-glow btn-heart">Open My Heart</button>
+      </div>
+    </section>
+
+    <!-- Surprise overlay -->
+    <div id="surprise-overlay" class="surprise-overlay hidden" aria-hidden="true">
+      <canvas id="confetti-canvas"></canvas>
+     <div class="galaxy-scene">
+
+    <canvas id="galaxyCanvas"></canvas>
+
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <div class="nebula nebula-3"></div>
+
+    <div class="galaxy-content">
+
+        <h1>Happy 22nd Monthsary ❤️</h1>
+
+        <p>
+            Every star in this universe reminds me of another reason to love you.
+        </p>
+
+        <div id="loveLetter" class="love-letter hidden">
+
+    <h2>My Bakeet koo ❤️</h2>
+
+   <p id="typedLetter"></p>
+</div>
+
+        <button id="close-surprise" class="galaxy-close">
+            Return
+        </button>
+
+    </div>
+
+</div>
+    </div>
+
+    <footer class="footer">
+      <p>Made with love · 22 months and counting ♡</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
