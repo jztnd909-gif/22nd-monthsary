@@ -1244,55 +1244,126 @@ button {
 }
 
 /* ===========================
-   Mobile Galaxy Layout
+   MOBILE GALAXY
 =========================== */
 
 @media (max-width:768px){
 
     .galaxy-scene{
-
         width:100%;
-
-        height:420px;
-
+        height:460px;
+        overflow:visible;
     }
 
     .planet{
-
-        animation-duration:5s;
-
+        position:absolute;
+        transform:translate(-50%,-50%) !important;
     }
 
     .planet[data-planet="0"]{
-
-        --orbit-x:-120px;
-        --orbit-y:-95px;
-        --size:60px;
-
+        left:20%;
+        top:25%;
+        width:60px;
+        height:60px;
     }
 
     .planet[data-planet="1"]{
-
-        --orbit-x:120px;
-        --orbit-y:-70px;
-        --size:72px;
-
+        left:80%;
+        top:32%;
+        width:72px;
+        height:72px;
     }
 
     .planet[data-planet="2"]{
-
-        --orbit-x:0px;
-        --orbit-y:130px;
-        --size:80px;
-
+        left:50%;
+        top:78%;
+        width:84px;
+        height:84px;
     }
 
     .planet-label{
+        font-size:.7rem;
+        bottom:-26px;
+        white-space:nowrap;
+    }
 
-        font-size:.65rem;
+}
+/* ==========================
+   Mobile Love Letter
+========================== */
 
-        bottom:-22px;
+@media (max-width:768px){
+
+    .love-letter{
+
+        width:90%;
+
+        max-width:340px;
+
+        padding:20px;
+
+        border-radius:18px;
+
+        margin-top:20px;
 
     }
 
+    .love-letter h2{
+
+        font-size:1.6rem;
+
+    }
+
+    .love-letter p{
+
+        font-size:.95rem;
+
+        line-height:1.8;
+
+    }
+
+}
+/* ==========================
+   MOBILE GALAXY FIX
+========================== */
+
+@media (max-width: 768px) {
+
+    .galaxy-scene {
+        width: 100%;
+        height: 500px;
+        max-width: 100%;
+        min-height: 500px;
+    }
+
+    .planet {
+        animation: planet-float 4s ease-in-out infinite;
+    }
+
+    /* Planet I - top left */
+    .planet[data-planet="0"] {
+        --orbit-x: -135px;
+        --orbit-y: -130px;
+        --size: 58px;
+    }
+
+    /* Planet II - top right */
+    .planet[data-planet="1"] {
+        --orbit-x: 135px;
+        --orbit-y: -80px;
+        --size: 68px;
+    }
+
+    /* Planet III - bottom center */
+    .planet[data-planet="2"] {
+        --orbit-x: 0px;
+        --orbit-y: 160px;
+        --size: 82px;
+    }
+
+    .planet-label {
+        font-size: 0.72rem;
+        bottom: -22px;
+        white-space: nowrap;
+    }
 }
